@@ -1,0 +1,1461 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Orçamento de materiais - Cartório da Mota"
+    >
+
+    <title>Orçamento de Materiais | Cartório da Mota</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         CABEÇALHO
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="header-top">
+
+            <div class="header-container">
+
+                <a
+                    href="#"
+                    class="header-logo"
+                    aria-label="Cartório da Mota"
+                >
+                    <img
+                        src="img/logo.png"
+                        alt="Cartório da Mota"
+                    >
+                </a>
+
+                <div class="header-title">
+
+                    <span class="header-kicker">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                        Área interna
+                    </span>
+
+                    <h1>
+                        Orçamento de Materiais
+                    </h1>
+
+                    <p>
+                        Pesquisa e comparação de fornecedores para compra.
+                    </p>
+
+                </div>
+
+                <div class="header-actions">
+
+                    <div class="header-action">
+
+                        <i class="fa-solid fa-calendar-days"></i>
+
+                        <span id="currentDate">
+                            --/--/----
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="header-action print-btn"
+                        id="printPage"
+                        type="button"
+                    >
+
+                        <i class="fa-solid fa-print"></i>
+
+                        <span>
+                            Imprimir
+                        </span>
+
+                    </button>
+
+                </div>
+
+                <button
+                    class="hamburger"
+                    id="menuToggle"
+                    type="button"
+                    aria-label="Abrir menu"
+                >
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- =====================================================
+             MENU DESKTOP
+        ====================================================== -->
+
+        <nav class="universal-navbar">
+
+            <div class="navbar-container">
+
+                <a
+                    href="#"
+                    class="nav-link active"
+                >
+
+                    <i class="fa-solid fa-house"></i>
+
+                    <span>
+                        Início
+                    </span>
+
+                </a>
+
+                <a
+                    href="#materiais"
+                    class="nav-link"
+                >
+
+                    <i class="fa-solid fa-boxes-stacked"></i>
+
+                    <span>
+                        Materiais
+                    </span>
+
+                </a>
+
+                <a
+                    href="#orientacoes"
+                    class="nav-link"
+                >
+
+                    <i class="fa-solid fa-circle-info"></i>
+
+                    <span>
+                        Orientações
+                    </span>
+
+                </a>
+
+            </div>
+
+        </nav>
+
+
+        <!-- =====================================================
+             MENU MOBILE
+        ====================================================== -->
+
+        <div
+            class="mobile-menu"
+            id="mobileMenu"
+            aria-hidden="true"
+        >
+
+            <div class="mobile-menu-header">
+
+                <span>
+                    Menu
+                </span>
+
+                <button
+                    id="mobileMenuClose"
+                    type="button"
+                    aria-label="Fechar menu"
+                >
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+            </div>
+
+            <div class="mobile-menu-links">
+
+                <a href="#">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    <span>
+                        Início
+                    </span>
+
+                </a>
+
+                <a href="#materiais">
+
+                    <i class="fa-solid fa-boxes-stacked"></i>
+
+                    <span>
+                        Materiais
+                    </span>
+
+                </a>
+
+                <a href="#orientacoes">
+
+                    <i class="fa-solid fa-circle-info"></i>
+
+                    <span>
+                        Orientações
+                    </span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div
+            class="mobile-overlay"
+            id="mobileOverlay"
+        ></div>
+
+    </header>
+
+
+    <!-- =====================================================
+         CONTEÚDO PRINCIPAL
+    ====================================================== -->
+
+    <main class="page">
+
+
+        <!-- =====================================================
+             HERO
+        ====================================================== -->
+
+        <section class="hero">
+
+            <div class="container">
+
+                <div class="section-tag">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    Solicitação de compra
+
+                </div>
+
+
+                <div class="hero-grid">
+
+                    <div>
+
+                        <h2>
+
+                            Orçamento para
+                            <br>
+
+                            <span>
+                                compra de materiais.
+                            </span>
+
+                        </h2>
+
+                        <p>
+
+                            Informe abaixo até
+                            <strong>
+                                3 opções de fornecedores
+                            </strong>
+                            para cada material.
+
+                            Os links serão usados para análise
+                            e comparação antes da compra.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="hero-card">
+
+                        <div class="hero-card-icon">
+
+                            <i class="fa-solid fa-link"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                3 opções por item
+                            </strong>
+
+                            <span>
+                                Compare fornecedores, modelos e preços.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             MATERIAIS
+        ====================================================== -->
+
+        <section
+            class="materials-section"
+            id="materiais"
+        >
+
+            <div class="container">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="mini-label">
+                            LISTA DE COMPRAS
+                        </span>
+
+                        <h2>
+                            Materiais solicitados
+                        </h2>
+
+                    </div>
+
+
+                    <div class="summary-badge">
+
+                        <i class="fa-solid fa-box"></i>
+
+                        <strong>
+                            9
+                        </strong>
+
+                        itens
+
+                    </div>
+
+                </div>
+    <!-- =====================================================
+         ITEM 01
+    ====================================================== -->
+
+    <div class="materials-grid">
+
+    <article class="material-card">
+
+        <div class="material-top">
+
+            <span class="number">
+                01
+            </span>
+
+            <span class="quantity">
+                6 unidades
+            </span>
+
+        </div>
+
+        <h3>
+            Adaptador Ethernet para USB
+        </h3>
+
+        <p>
+            Adaptador de rede Ethernet para conexão USB.
+        </p>
+
+
+        <div class="supplier-links">
+
+            <a
+                href="https://www.dell.com/pt-br/shop/adaptador-da-dell-usb-30-para-ethernet-boot-pxe/apd/470-aaox/acess%C3%B3rios-para-computador"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Dell
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://www.hp.com/br-pt/shop/adaptador-de-rede-hp-rj45-femea-8ww43aa.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Hp
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://www.kabum.com.br/produto/112410/adaptador-de-rede-tp-link-ethernet-gigabit-usb-3-0-branco-ue300?gclsrc=aw.ds&utm_id=22429583908&gad_source=1&gad_campaignid=22429583908&gbraid=0AAAAADx-HyGbp8jRq4tC-H3UyB-_BJV8N&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXwp42KmFg_aMhJxig_h0pwzhu2OiNldAz_zXBva7beeXTlTDA1W57IaAgTpEALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Kabum
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+        </div>
+
+    </article>
+
+
+
+    <!-- =====================================================
+         ITEM 02
+    ====================================================== -->
+
+    <article class="material-card">
+
+        <div class="material-top">
+
+            <span class="number">
+                02
+            </span>
+
+            <span class="quantity">
+                1 unidade
+            </span>
+
+        </div>
+
+        <h3>
+            Cafeteira
+        </h3>
+
+        <p>
+            Cafeteira para uso interno do cartório.
+        </p>
+
+
+        <div class="supplier-links">
+
+            <a
+                href="https://www.kabum.com.br/produto/1035347/cafeteira-tres-coracoes-g1-lov-vermelha-220v-compacta-rapida-e-moderna?gclsrc=aw.ds&gad_source=1&gad_campaignid=23658621816&gbraid=0AAAAADx-HyELIEO04qYw-ejfKAv1jcfEJ&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXyEvSdnvL2YkkxwkZbujrjSheRg82busOtjfXq3kqEYh8OdJitL04saAg3aEALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Kabum ( Promoção )
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://www.mercadolivre.com.br/cafeteira-espresso-lov-automatica-vermelha-3-coracoes-vermelho/p/MLB18572540#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=19&type=product&tracking_id=94ec111d-56a3-4e08-a297-75876139b81d&wid=MLB6766628864&sid=search"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Mercado Livre
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://www.magazineluiza.com.br/cafeteira-espresso-tres-lov-vermelha/p/236950700/ep/ctcr/?&utm_source=google&utm_medium=cpc&utm_campaign=google_eco_apl_pro_app_none_none_none_none-geral-catalogoapp&utm_term=76792&utm_content=catalogoapp_con_amp_catalogogoogle_cat_tod_none&partner_id=76792&seller_id=magazineluiza&utm_source=google&utm_medium=cpc&utm_term=84396&utm_campaign=google_eco_per_ven_pla_arp_apo_3p_ep-0326&utm_content=&partner_id=84396&gclsrc=aw.ds&gad_source=1&gad_campaignid=23594804622&gbraid=0AAAAAD4zZmTe81KH0BoUrlEAhII5-gYtb&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXy1yoJBF7qRh24nrc-_S6Ana3GXRrLhozckQzjwYjM_sodihcvBYnkaAszPEALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Magazine Luiza
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+        </div>
+
+    </article>
+
+
+
+    <!-- =====================================================
+         ITEM 03
+    ====================================================== -->
+
+    <article class="material-card">
+
+        <div class="material-top">
+
+            <span class="number">
+                03
+            </span>
+
+            <span class="quantity">
+                2 unidades
+            </span>
+
+        </div>
+
+        <h3>
+            Samsung Galaxy A17
+        </h3>
+
+        <p>
+            Smartphone corporativo para uso institucional.
+        </p>
+
+
+        <div class="supplier-links">
+
+            <a
+                href="https://www.mercadolivre.com.br/celular-samsung-galaxy-a17-com-ia-128gb-4gb-ram-cam-de-50mp-tela-de-67-nfc-ip54-azul/p/MLB54986607#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=6bd75b41-6e88-43f8-8600-5826ee77139e&wid=MLB6564634598&sid=search"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Mercado Livre
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://www.kabum.com.br/produto/927085/smartphone-ssg-glxy-a17-4g-128gb-sm-a175fzklzto-preto?gclsrc=aw.ds&gad_source=4&gad_campaignid=24155739802&gbraid=0AAAAADx-HyE4i2kxZVG9580qjMnsCofj-&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXwwmnNlKh0uebuZB45OEolHZUDu6M9Ah1Bk8geCLQiEl6LY-12UCmQaArh4EALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Kabum
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://www.magazineluiza.com.br/smartphone-samsung-galaxy-a17-128gb-4gb-ram-cinza-67-cam-tripla-selfie-13mp/p/240575600/te/ga17/?&seller_id=magazineluiza&utm_source=google&utm_medium=cpc&utm_term=84721&utm_campaign=&utm_content=&partner_id=84721&gclsrc=aw.ds&gad_source=4&gad_campaignid=23669098237&gbraid=0AAAAAD4zZmTH0kTs4UJvDaMzyDbI9uBN-&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXy3aHqF4-2-q6MLq0t2RK-YYwIIatdkWmgBaG7IFZfg4HQYP2Uqe-caAlkEEALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Magazine Luiza
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+        </div>
+
+    </article>
+
+
+
+    <!-- =====================================================
+         ITEM 04
+    ====================================================== -->
+
+    <article class="material-card">
+
+        <div class="material-top">
+
+            <span class="number">
+                04
+            </span>
+
+            <span class="quantity">
+                3 unidades
+            </span>
+
+        </div>
+
+        <h3>
+            Fones de ouvido corporativos
+        </h3>
+
+        <p>
+            Fones para utilização em atividades corporativas.
+        </p>
+
+
+        <div class="supplier-links">
+
+            <a
+                href="https://www.mercadolivre.com.br/fone-de-ouvido-headset-callcenter-telemarketing-usb/up/MLBU1458486977#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=11&type=product&tracking_id=b4897fd1-ddcf-456b-8af9-f09900a7c9a1&wid=MLB3816182749&sid=search"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Mercado Livre
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://www.kabum.com.br/produto/275181/headset-hp-dhe-8009-p3-driver-40mm-preto-194r3aa?gclsrc=aw.ds&&utm_id=22427039975&gad_source=4&gad_campaignid=22427039975&gbraid=0AAAAADx-HyHzkCFRPtdEmxTAiwdFEDfHf&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXzeG6EYCmUnQ0Aeew_l8vQbY39lGejVOPkywquMY4I1agBH8ydLjUEaAk3XEALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Kabum
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://www.magazineluiza.com.br/fone-de-ouvido-headset-callcenter-usb-com-microfone-botoes-de-volume-cancelamento-headset-usb/p/agbgfk5053/ea/hecf/?&seller_id=dimportesltda&utm_source=google&utm_medium=cpc&utm_term=84434&utm_campaign=google_eco_per_ven_pla_tc_sor_3p_ea-ga-tb-wea-b-0326&utm_content=&partner_id=84434&gclsrc=aw.ds&gad_source=4&gad_campaignid=23594805027&gbraid=0AAAAAD4zZmS5x9BQlnafpS3TF6bAoJ_mS&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXwM6wgwY7GLHF-E62096fbJtjmuYWIOVGFcHhKu2rXnO5ZudS0TkEIaAlDvEALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Magazine Luiza
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+        </div>
+
+    </article>
+
+
+
+    <!-- =====================================================
+         ITEM 05
+    ====================================================== -->
+
+    <article class="material-card">
+
+        <div class="material-top">
+
+            <span class="number">
+                05
+            </span>
+
+            <span class="quantity">
+                1 unidade
+            </span>
+
+        </div>
+
+        <h3>
+            Scanner Canon Dr-C230
+        </h3>
+
+        <p>
+            Scanner destinado para serviços no adm
+        </p>
+
+
+        <div class="supplier-links">
+
+            <a
+                href="https://www.mercadolivre.com.br/scanner-canon-dr-c230-imageformula/p/MLB35492830#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=639600e5-598b-4363-8c38-e03f8bf899dc&wid=MLB5120149239&sid=search"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Mercado Livre
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://www.macrosolution.com.br/scanner-canon-drc230?gad_source=4&gad_campaignid=17189421038&gbraid=0AAAAAD_UL8vWb4tBSWEPm9ok9m-wX_OL2&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXwAOqHUz0aChKa3GsX0iCSC-0YvKUywGtyFKhYstMy1w9Y9d38N7XAaAr5aEALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Macro Solution
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://shopee.com.br/product/683223635/29543512339?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTEcgAAAAwmd50ukDCRIsxup2dM2_IxXw4Xq4umavPTcqe_A_97tmtjlxjJKBkJtFKTKDyLfQQmdaYBXA0y4LMo3F_jDZR8B15EOL7zM_arBerWax3m8ZtTRDjtfYuQmt5nRA15A4_yscFQTGjKAdm_AB8Rpg"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Shopee
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+        </div>
+
+    </article>
+
+
+
+    <!-- =====================================================
+         ITEM 06
+    ====================================================== -->
+
+    <article class="material-card">
+
+        <div class="material-top">
+
+            <span class="number">
+                06
+            </span>
+
+            <span class="quantity">
+                1 unidade
+            </span>
+
+        </div>
+
+        <h3>
+            Televisão LG 50'
+        </h3>
+
+        <p>
+            Televisão para a sala de reunião
+        </p>
+
+
+        <div class="supplier-links">
+
+            <a
+                href="https://www.mercadolivre.com.br/smart-tv-profissional-4k-50-lg-uhd-50au801-processador-7-ai-ger8-super-upscaling-google-cast-alexa-integrado-controle-ai-smart-magic-webos-25/p/MLB61517857?pdp_filters=item_id:MLB6646785668&matt_tool=30411385&matt_internal_campaign_id=352646140&matt_word=&matt_source=google&matt_campaign_id=23825084879&matt_ad_group_id=198224009223&matt_match_type=&matt_network=g&matt_device=c&matt_creative=821979130520&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=5580970259&matt_product_id=MLB6646785668&matt_product_partition_id=2496974917094&matt_target_id=aud-2494373075481:pla-2496974917094&cq_src=google_ads&cq_cmp=23825084879&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=23825084879&gbraid=0AAAAAD93qcBQXnkaDHT6SwLXfpQ6FxgbC&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXyIOCMJE-uJxMtWsDs8e8smX5bfh0NUP1a1pt340GPGcXehkUag_7QaAs9_EALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Mercado Livre
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://www.kabum.com.br/produto/899954/smart-tv-lg-4k-uhd-ai-50-processador-7-gen8-webos-25-50ua8550psa-bivolt?gclsrc=aw.ds&gad_source=1&gad_campaignid=23668965799&gbraid=0AAAAADx-HyH3Q7ha_R4toUhoMxn69Q5vs&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXy3e9t2iP8wYmFzhrHBaS517vYnEMBu7y2q-6_7pKexHH0rGhMkod0aAiGAEALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Kabum
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://www.magazineluiza.com.br/smart-tv-lg-50-led-4k-uhd-smart-pro-webos-24-50au801c0sa-bwz/p/ega28h1cj5/et/tled/?&seller_id=2eletroinfo&utm_source=google&utm_medium=cpc&utm_term=84435&utm_campaign=google_eco_per_ven_pla_tc_sor_3p_et-a-0326&utm_content=&partner_id=84435&gclsrc=aw.ds&gad_source=1&gad_campaignid=23605391656&gbraid=0AAAAAD4zZmQ8uRhQzTaBU1SVD1taybTin&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXz8z3HGh8I1ZX0owTRrL2NHLvSGeyQADzfEK-sO8BchiVfg5OBB_kEaAuVSEALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Magazine Luiza
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+        </div>
+
+    </article>
+
+
+
+    <!-- =====================================================
+         ITEM 07
+    ====================================================== -->
+
+    <article class="material-card">
+
+        <div class="material-top">
+
+            <span class="number">
+                07
+            </span>
+
+            <span class="quantity">
+                1 unidade
+            </span>
+
+        </div>
+
+        <h3>
+            Alicate de crimpar cabo de rede
+        </h3>
+
+        <p>
+            Ferramenta para crimpagem de conectores de rede.
+        </p>
+
+
+        <div class="supplier-links">
+
+            <a
+                href="https://www.mercadolivre.com.br/100-rj45-ez--alicate-crimpar-cabo-rede-cat567-vazado-kit/up/MLBU3445408502?pdp_filters=item_id%3AMLB4220504009&from=gshop&matt_tool=41164019&matt_word=&matt_source=google&matt_campaign_id=23351281871&matt_ad_group_id=187212311982&matt_match_type=&matt_network=g&matt_device=c&matt_creative=787871580704&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=5409042499&matt_product_id=MLBU3445408502&matt_product_partition_id=2497514885716&matt_target_id=aud-2494373075481%3Apla-2497514885716&cq_src=google_ads&cq_cmp=23351281871&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=23351281871&gbraid=0AAAAAD93qcACFJJz9L093RshpzysDoTJ4&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXx1wyRDeQd56NxTZJA3XZU_EcWXDSDd87K1fwzfHZ-cJVnmYLQ910AaAuhZEALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Mercado Livre ( Kit com RJ45 )
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://www.mercadolivre.com.br/kit-testador-e-alicate-crimpador-rj45-rj11-rj12-vonder-com-estojo/p/MLB24656283?pdp_filters=item_id%3AMLB5388391458&from=gshop&matt_tool=30473921&matt_word=&matt_source=google&matt_campaign_id=23440873674&matt_ad_group_id=194474646914&matt_match_type=&matt_network=g&matt_device=c&matt_creative=792396423580&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=735125422&matt_product_id=MLB24656283-product&matt_product_partition_id=2496334887035&matt_target_id=aud-2494373075481:pla-2496334887035&cq_src=google_ads&cq_cmp=23440873674&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=23440873674&gbraid=0AAAAAD93qcDtm8qukbnBz0is_zdcIKw6F&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXz-C9oLGM5L34-V7xRHb8E7GTi31irSpD40kAVvJjbLMNuz-nY2i6kaAuRYEALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Mercado Livre ( Kit com testador )
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://www.kabum.com.br/produto/572023/alicate-de-crimpagem-profissional-cat5-cat5e-cat6-cat7-vazado?gclsrc=aw.ds&gad_source=4&gad_campaignid=23658938064&gbraid=0AAAAADx-HyGEmOtchpKOCvnd8Dvv6sCJx&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXzmfPVfIzfQlOav4Dl5nwYQx7bGI3XPXrlCkVv19GSt7Z5PDS-AbPYaAr8aEALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Kabum
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+        </div>
+
+    </article>
+
+
+
+    <!-- =====================================================
+         ITEM 08
+    ====================================================== -->
+
+    <article class="material-card">
+
+        <div class="material-top">
+
+            <span class="number">
+                08
+            </span>
+
+            <span class="quantity">
+                1 caixa
+            </span>
+
+        </div>
+
+        <h3>
+            Conectores RJ45 para cabo de rede
+        </h3>
+
+        <p>
+            Conectores para montagem de cabos de rede.
+        </p>
+
+
+        <div class="supplier-links">
+
+            <a
+                href="https://www.mercadolivre.com.br/conector-rj45-macho-cat66a-ez-crimp-cabo-rede-vazado-100un-digital-informatica/p/MLB76244282#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=5&type=product&tracking_id=56073d2e-88b3-43b4-bddd-c0f67588fd3f&wid=MLB4993083865&sid=search"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Mercado Livre
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://www.kabum.com.br/produto/429124/100-conector-exbom-rj45-cat5e-ez-vazado-8p8c-rj-45-para-cabo-de-rede-patch-cord-lan?gclsrc=aw.ds&gad_source=4&gad_campaignid=23658938064&gbraid=0AAAAADx-HyGEmOtchpKOCvnd8Dvv6sCJx&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXxswdlXSlaA5vrqys62vYnzpZXik3TKdM6qU_GczdzAwgd0lWdLPgQaAhGCEALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Kabum
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://shopee.com.br/product/1700327825/23899218773?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTEdAAAAAygYXFAxgwKrsrSQVUVPUnXIC12HXePgVsq-ywvHx2op7A7WUzeVj16F4mTSfzqZKYik5sFoNrRtwv3kJxLgf_dGS23NzpOep_w1g6W31s8rnJxX8q5nJQaC4DAhVI9U8cRNN1kbh-HccOzBlZwjiKQ&gad_source=1&gad_campaignid=24154140392&gbraid=0AAAAACoEtRm12B4EpUUVfdWw-opGNJYjU&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXytRcIZii4qhRzNHILcDFNYI7i4LCWGcwQawjy45kNt01k44uetRZMaAiIZEALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Shopee
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+        </div>
+
+    </article>
+
+
+
+    <!-- =====================================================
+         ITEM 09
+    ====================================================== -->
+
+    <article class="material-card">
+
+        <div class="material-top">
+
+            <span class="number">
+                09
+            </span>
+
+            <span class="quantity">
+                1 rolo
+            </span>
+
+        </div>
+
+        <h3>
+            Velcro preto para organização de cabos
+        </h3>
+
+        <p>
+            Rolo de velcro preto para organização e fixação de cabos.
+        </p>
+
+
+        <div class="supplier-links">
+
+            <a
+                href="https://www.mercadolivre.com.br/fita-velcro-organizadora-de-cabos-5m-general-pratica/up/MLBU4025554514#polycard_client=search-desktop&float_highlight=last_units&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=7&type=product&tracking_id=e3727ebb-cfd9-456b-80a2-d5227067f226&wid=MLB6852203326&sid=search"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Mercado Livre 
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://www.kabum.com.br/produto/362524/organizador-bracadeira-de-cabos-ugreen-pc-e-instrumentos-5m?gclsrc=aw.ds&gad_source=4&gad_campaignid=23590545490&gbraid=0AAAAADx-HyHJjOdranIUU6eYYL9K2iBod&gclid=Cj0KCQjw16_UBhCqARIsAIdOaXyV33S_hJyitYKgZP9p6u3TJ8TN52m6Ghgtb2aJ8AaGnprHeCVgE_saAkPiEALw_wcB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Kabum
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+
+            <a
+                href="https://shopee.com.br/product/967842391/23592858592?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTEcgAAAAxAqCBq2UURL1a55WXXUjpCliKdkuD8D_edNQs7-83RZC-86y9COpBNGfCp7DtTbUtLuzecAXnrbiU7UOd9wU4buDKoaZcBh_v9PnM9bStyk6UqHZpJL4DJ56JtmtEEHRsGsjBsKZtg8Nl4G3tNaQ"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="supplier-link"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    Shopee
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+        </div>
+
+    </article>
+
+
+</div>
+
+
+
+                <!-- =====================================================
+                     BARRA DE AÇÕES
+                ====================================================== -->
+
+                <div class="action-bar">
+
+                    <div>
+
+                        <strong>
+                            Orçamento preenchido?
+                        </strong>
+
+                        <span>
+                            Abra os links para conferir os produtos
+                            ou imprima esta página para análise.
+                        </span>
+
+                    </div>
+
+
+                    <div class="action-buttons">
+
+                        <button
+                            class="btn-secondary"
+                            id="clearLinks"
+                            type="button"
+                        >
+
+                            <i class="fa-solid fa-rotate-left"></i>
+
+                            Limpar
+
+                        </button>
+
+
+                        <button
+                            class="btn-primary"
+                            id="openLinks"
+                            type="button"
+                        >
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            Abrir links
+
+                        </button>
+
+
+                        <button
+                            class="btn-primary dark"
+                            id="printBottom"
+                            type="button"
+                        >
+
+                            <i class="fa-solid fa-print"></i>
+
+                            Imprimir orçamento
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             ORIENTAÇÕES
+        ====================================================== -->
+
+        <section
+            class="orientation"
+            id="orientacoes"
+        >
+
+            <div class="container">
+
+                <div class="orientation-card">
+
+                    <div class="orientation-icon">
+
+                        <i class="fa-solid fa-circle-info"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Orientação para preenchimento
+                        </h3>
+
+                        <p>
+
+                            Coloque links de fornecedores confiáveis.
+                            Sempre que possível, compare preço,
+                            prazo de entrega, especificação técnica
+                            e garantia antes da escolha.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         RODAPÉ
+    ====================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+
+            <!-- MARCA -->
+
+            <div class="footer-brand">
+
+                <a
+                    href="#"
+                    class="footer-logo-link"
+                >
+
+                    <img
+                        src="img/logofooter.png"
+                        alt="Cartório da Mota"
+                        class="footer-logo"
+                    >
+
+                </a>
+
+                <p>
+
+                    O Cartório da Mota atua com excelência,
+                    transparência e segurança jurídica,
+                    oferecendo um atendimento moderno e humanizado.
+
+                </p>
+
+            </div>
+
+
+
+            <!-- LINKS -->
+
+            <div class="footer-column">
+
+                <h3>
+                    Orçamento
+                </h3>
+
+                <nav class="footer-links">
+
+                    <a href="#materiais">
+                        Materiais
+                    </a>
+
+                    <a href="#orientacoes">
+                        Orientações
+                    </a>
+
+                    <a
+                        href="#"
+                        id="footerPrint"
+                    >
+                        Imprimir orçamento
+                    </a>
+
+                </nav>
+
+            </div>
+
+
+
+            <!-- CONTATO -->
+
+            <div class="footer-column footer-contact">
+
+                <h3>
+                    Atendimento
+                </h3>
+
+
+                <div class="footer-contact-item">
+
+                    <span class="footer-icon">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                    </span>
+
+                    <div>
+
+                        <small>
+                            ENDEREÇO
+                        </small>
+
+                        <p>
+                            Rua Machado de Assis, Nº 101 - Centro
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="footer-contact-item">
+
+                    <span class="footer-icon">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                    </span>
+
+                    <div>
+
+                        <small>
+                            TELEFONE
+                        </small>
+
+                        <a href="tel:+556436511524">
+                            (64) 3651-1524
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="footer-contact-item">
+
+                    <span class="footer-icon">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                    </span>
+
+                    <div>
+
+                        <small>
+                            WHATSAPP
+                        </small>
+
+                        <a
+                            href="https://wa.me/5564981622179"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            (64) 9 8162-2179
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Cartório da Mota.
+                Todos os direitos reservados.
+            </p>
+
+            <p class="developer">
+
+                Desenvolvido por
+                <strong>
+                    Pablo de Jesus
+                </strong>
+
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
